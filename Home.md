@@ -6,3 +6,6 @@ Welcome to the demo-12-avenger- wiki!
 Instalación[Instalación del proyecto](Instalación del proyecto) del proyecto
 [Instalación del proyecto](Instalación del proyecto)
 Instalación[Instalación ](Instalación) del proyecto
+
+# Enlace a la pagina de ejemplo desde home
+pagina de ejemplo[pagina de ejemplo](pagina de ejemplo)
