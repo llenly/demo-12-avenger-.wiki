@@ -5,3 +5,4 @@ Welcome to the demo-12-avenger- wiki!
 ### Instalación agregando referencia a la pagina instalación mediante un link, hacer referencia al nombre de la pagina o con la url de dicha pagina instalación el nombre del link tiene que ser el mismo nombre que tiene la pagina 
 Instalación[Instalación del proyecto](Instalación del proyecto) del proyecto
 [Instalación del proyecto](Instalación del proyecto)
+Instalación[Instalación ](Instalación) del proyecto
