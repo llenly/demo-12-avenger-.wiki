@@ -8,4 +8,4 @@ Instalación[Instalación del proyecto](Instalación del proyecto) del proyecto
 Instalación[Instalación ](Instalación) del proyecto
 
 # Enlace a la pagina de ejemplo desde home
-pagina de ejemplo[pagina de ejemplo](pagina de ejemplo)
+[pagina de ejemplo](pagina de ejemplo)
